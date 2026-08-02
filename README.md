@@ -30,7 +30,7 @@ Full source is closed on these — commercial apps with paywalled features.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[carsim](https://github.com/shivtchandra/carsim)** | DriveScope — car discovery & comparison, 3D previews | Next.js, Three.js, Firebase |
+| **[drivescope](https://github.com/shivtchandra/drivescope)** | DriveScope — car discovery & comparison, 3D previews | Next.js, Three.js, Firebase |
 | **[webrand](https://github.com/shivtchandra/webrand)** | We Brand Corp agency site — kinetic-type scroll storytelling | Next.js, Framer Motion |
 | **[clothit](https://github.com/shivtchandra/clothit)** | Fashion discovery engine for Instagram-native D2C brands | Next.js, PostgreSQL |
 | **[samraksha](https://github.com/shivtchandra/samraksha)** | Samraksha Projects — land intelligence for enterprise | Next.js, Motion |
