@@ -36,7 +36,7 @@ Full source is closed on these — commercial apps with paywalled features.
 | **[samraksha](https://github.com/shivtchandra/samraksha)** | Samraksha Projects — land intelligence for enterprise | Next.js, Motion |
 | **[CivicWatch](https://github.com/shivtchandra/CivicWatch)** | Real-time civic issue & crime reporting platform | Vite, React, PostgreSQL |
 | **[OriginsCocoa](https://github.com/shivtchandra/OriginsCocoa)** | Premium Indian cacao brand site | Next.js, Framer Motion |
-| **[minicursor](https://github.com/shivtchandra/minicursor)** | Token-economy stack that cuts waste in AI coding agent sessions | Python, MCP |
+| **[Frugal-Mcp](https://github.com/shivtchandra/minicursor)** | Token-economy stack that cuts waste in AI coding agent sessions | Python, MCP |
 | **[design-director](https://github.com/shivtchandra/design-director)** | Agent skill: plans colors, fonts, motion from real catalogs, then ships UI | Agent Skill (Cursor/Claude Code/Codex) |
 | **[Resumit](https://github.com/shivtchandra/Resumit)** | AI resume workflow — ATS diagnosis, rewrite, GitHub-project matching | React, FastAPI |
 
